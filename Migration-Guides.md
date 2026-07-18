@@ -1,4 +1,4 @@
-# Hyphlow 0.5.3 -> Hyphlow 0.6.1
+# Hyphlow 0.5.3 -> 0.6.x
 
 Most projects will migrate smoothly, but there are a few steps you should follow to ensure everything updates correctly.
 
@@ -6,7 +6,7 @@ Most projects will migrate smoothly, but there are a few steps you should follow
 Before upgrading any logic engine, always create a backup or a new branch.
 
 ## 2. Update Required Dependencies
-Hyphlow 0.6.1 depends on updated shared libraries.
+Hyphlow 0.6.x depends on updated shared libraries.
 
 - Update [AtMycelia Common Lib](https://github.com/Atelier-Mycelia/CommonLib)
   - First remove the one you have installed, then update to the latest as per that repo's instructions.
@@ -37,3 +37,8 @@ Focus on:
 
 ## 6. Report Any Issues
 If you encounter any bugs, please report them on either the [Issues page](https://github.com/Atelier-Mycelia/Hyphlow/issues) or the [Itch.io Discussion Board.](https://ateliermycelia.itch.io/hyphlow-alchemic-logic-engine/community)
+
+# Ver 0.6.1 -> 0.6.2
+- Uninstall the former version
+- Delete everything under Resources said version generated
+- Reinstall through the same process as before
